@@ -1,0 +1,16 @@
+{
+  "schema": "dnsa-framework-upgrade-v1",
+  "sourceSha": "5db09fd67153c1fd117e1d92cdd39992bd7370ef166dba68dd821c2c0c527dd2",
+  "approvalPolicy": "remediation-approval-v2",
+  "plan": {
+    "ecosystem": ".NET",
+    "packageId": "TargetFramework",
+    "fromVersion": "5.0",
+    "toVersion": "10.0",
+    "manifestPath": "TestSite.csproj",
+    "advisoryId": "DOTNET-EOL-5-0"
+  },
+  "files": {
+    "TestSite.csproj": "5db09fd67153c1fd117e1d92cdd39992bd7370ef166dba68dd821c2c0c527dd2"
+  }
+}
